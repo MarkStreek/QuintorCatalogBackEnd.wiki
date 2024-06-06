@@ -14,3 +14,10 @@ The following packages will be looked through:
 - **DTO**
 - **Entities**
 - **Model**
+
+
+## Disclaimer 
+
+This project was built by third-year bioinformatics students of the Hanze University of Applied Sciences. The project was built in 1 semester. The project is not perfect and can be improved in many ways. Hopefully, this wiki is a good starting point for future developers who want to expand the project. 
+
+
