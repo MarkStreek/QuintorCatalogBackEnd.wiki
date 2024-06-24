@@ -6,14 +6,16 @@ This wiki will deep dive into the project functionalities and approaches. This i
 
 Take a look at the navigation for handled subjects. This wiki will walk through the packages and additionally tell more about the classes in the packages and important techniques used.
 
-The following packages will be looked through: 
+The following packages are present in the project: 
 
 - **Auth**
 - **Config**
-- **Controllers**
+- **Controller**
 - **DTO**
 - **Entities**
 - **Model**
+- **Repository**
+- **Services**
 
 
 ## Disclaimer 
