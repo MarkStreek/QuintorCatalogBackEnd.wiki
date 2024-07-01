@@ -26,11 +26,11 @@ This project was built by third-year bioinformatics students of the Hanze Univer
 
 **Project Contributors:**
 
-- [Mark van de Streek](https://github.com/yourusername)
-- [Sibren Reekers](https://github.com/schoolmateusername)
+- [Mark van de Streek](https://github.com/MarkStreek)
+- [Sibren Reekers](https://github.com/SibrenReekers)
 
 **Quintor Hardware Catalog:**
-- [Exercise for Software Company](https://github.com/yourrepository)
+- [Exercise for Software Company](https://github.com/MarkStreek/QuintorCatalogBackEnd)
 
 **Institution:**
 - Third-Year Bioinformatics Students at the Hanze University of Applied Sciences
@@ -43,11 +43,11 @@ This project was built by third-year bioinformatics students of the Hanze Univer
 - [Repository Home](https://github.com/QuintorCatalogBackEnd)
 - [Project Wiki](https://github.com/QuintorCatalogBackEnd/wiki)
 - [Issues](https://github.com/QuintorCatalogBackEnd/issues)
-- [Pull Requests](https://github.com/QuintorCatalogBackEnd/pulls)
 
 **Contact Information:**
 - For any questions or feedback, please contact us at:
   - [mvdstreek2003@gmail.com](mailto:mvdstreek2003@gmail.com)
+  - [s.h.b.reekers@st.hanze.nl](mailto:s.h.b.reekers@st.hanze.nl)
 
 ---
 
